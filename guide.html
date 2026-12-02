@@ -281,10 +281,30 @@
       <li>Settings → Sync and backups → Backups → Export data writes a JSON file and offers the share sheet.</li>
       <li>Under Backups, turn on "Automatic daily backup" (it comes with the monthly, yearly or lifetime unlock, not the free week or Essentials), and restore or delete any of them from the list.</li>
       <li>Settings → Import has CSV templates to download for tasks, events, work schedule and rhythms, and imports a filled-in CSV.</li>
+      <li>To bring tasks over from Apple Reminders, Todoist, TickTick or Things 3, see the next section.</li>
     </ol>
     <p class="note">Restoring replaces tasks and lists, events and calendars, notes, the work schedule and rhythm profiles. It is not a merge.</p>
     <p class="note">A backup restores in the version of RoutineArc that made it or a later one. An older version says to update first, and changes nothing.</p>
     <p class="note">On a device that syncs, what you restore replaces what your other devices have too, as each of them syncs. Something another device deleted after the backup was made may stay deleted.</p>
+
+    <h3>Bring tasks over from another app</h3>
+    <p>Bring your tasks over from Apple Reminders, Todoist, TickTick or Things 3. You see what would be added before anything is, and nothing is changed in the other app.</p>
+    <ol>
+      <li>Open Settings → Import. Under "From another app", tap the app your tasks are in.</li>
+      <li>For Apple Reminders, tap "Choose lists". RoutineArc asks to see your reminders, then shows your lists, each one chosen. Tap a list to leave it out, then tap the button under them to read the rest. Reminders itself is never changed.</li>
+      <li>If RoutineArc was not allowed to see your reminders, the screen says where to allow it in the Settings app, with a button that goes there.</li>
+      <li>For Todoist, TickTick or Things 3, the screen gives that app’s steps for saving your tasks as a file. Then tap "Choose file", or "Choose main.sqlite" for Things 3, and choose the file.</li>
+      <li>The preview says how many tasks would be added, and into which lists: one of yours with the same name, or one marked (new) that the import makes. A list marked (shared) is shared with others, and everyone in it sees the tasks added.</li>
+      <li>Tasks done in the other app are left out. When there are some, turn on "Include completed" to bring them over too, ticked off.</li>
+      <li>"Left out" says what is not added, and why, such as tasks already imported or already in RoutineArc with the same words. "Brought over another way" says what came over differently, such as a repeat RoutineArc cannot set, which is written in the task’s notes.</li>
+      <li>Tap Import, which says how many tasks it adds. When it is done, "Undo import" takes back the tasks and lists this import added, unless they have been changed since. It is there until you tap "Done".</li>
+    </ol>
+    <p class="note">Import again later to bring in only what is new: what an import brought before, and what is already in RoutineArc with the same title and day, is left out.</p>
+    <p class="note">Projects and lists arrive as lists of the same name. Folders, areas, labels and tags arrive as tags, and a section or heading is written in the notes of each task under it.</p>
+    <p class="note">A list someone else shares with you is never used: the import makes a list of your own with that name.</p>
+    <p class="note">Alerts are not brought over. One import adds at most 5,000 tasks.</p>
+    <p class="note">The links under the steps for Todoist and Things 3 open those apps’ own help pages.</p>
+    <p class="note">After the free week, importing needs an unlock, as adding a task does.</p>
 
     <h3>Sync across your devices</h3>
     <p>With RoutineArc Unlimited, your tasks, events, notes and the rest can be the same on each of your devices, through your own iCloud.</p>
@@ -543,7 +563,7 @@
       <li>AI and memory: AI engine picks what reads what you type, What AI does switches each feature on and off, "Learn facts automatically" among them, and Memory opens what the app remembers about you.</li>
       <li>Places: Saved places opens "Saved Places", and Address lookup holds "Look up addresses", for network geocoding.</li>
       <li>Sync and backups: Sync Across Devices turns on iCloud sync, on a device that can sync. Backups holds "Export data", "Restore from backup", the count of what is on this device, and "Automatic daily backup".</li>
-      <li>Import: Templates and imports has CSV templates to download, and imports a filled-in CSV.</li>
+      <li>Import: From another app brings tasks over from Apple Reminders, Todoist, TickTick or Things 3, and Templates and imports has CSV templates to download, and imports a filled-in CSV.</li>
       <li>Privacy: Privacy policy opens the privacy policy, and Permissions holds "RoutineArc in iOS Settings", which opens iOS Settings at RoutineArc, with what each permission is for under it.</li>
     </ol>
     <p class="note">"Only on days I work", under Work on the Planning page, is on by default: with a work schedule, the rhythm's tasks show only on days that have a shift and go on your days off, and what you did not finish on your last shift comes back on your next one. Turn it off to see them every day.</p>
